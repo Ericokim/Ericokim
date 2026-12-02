@@ -1,0 +1,96 @@
+{
+  "username": "Ericokim",
+  "name": "Eric Munene",
+  "avatar_id": 29396560,
+  "location": "Nairobi, Kenya",
+  "college": "Catholic University of Eastern Africa · 2014–2019",
+  "learning": "Industrial IoT, Modbus & applied AI",
+  "roles": [
+    "Full-stack engineer",
+    "React & TypeScript developer",
+    "Node.js API engineer",
+    "Industrial IoT learner"
+  ],
+  "email": "erickims08@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/eric-m-kimathi/",
+  "coding": {
+    "leetcode": {
+      "url": null,
+      "count": null,
+      "goal": null
+    },
+    "codechef": {
+      "url": null,
+      "count": null,
+      "goal": null
+    },
+    "geeksforgeeks": {
+      "url": null,
+      "count": null,
+      "goal": null
+    },
+    "hackerrank": {
+      "url": null,
+      "count": null,
+      "goal": null
+    }
+  },
+  "projects": [
+    {
+      "repo": "rapidtriage-ems",
+      "lines": [
+        "Offline-first triage intake for paramedics,",
+        "with SQLite sync to an Express API."
+      ],
+      "language": "TypeScript",
+      "tech": [
+        "react",
+        "typescript",
+        "express",
+        "postgresql"
+      ]
+    },
+    {
+      "repo": "SurveyFlow",
+      "lines": [
+        "Build and publish surveys, collect responses,",
+        "and analyse results in a MERN dashboard."
+      ],
+      "language": "JavaScript",
+      "tech": [
+        "mongodb",
+        "express",
+        "react",
+        "nodedotjs"
+      ]
+    },
+    {
+      "repo": "weatherai-ops",
+      "lines": [
+        "Search locations, track forecasts, and turn",
+        "weather data into practical operational advice."
+      ],
+      "language": "TypeScript",
+      "tech": [
+        "typescript",
+        "react",
+        "tailwindcss",
+        "vite"
+      ]
+    },
+    {
+      "repo": "educms",
+      "lines": [
+        "Manage educational content and role-based",
+        "access with a public publishing portal."
+      ],
+      "language": "TypeScript",
+      "tech": [
+        "react",
+        "shadcnui",
+        "express",
+        "postgresql"
+      ]
+    }
+  ]
+}

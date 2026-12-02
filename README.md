@@ -1,35 +1,72 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Eric Munene
-===================================================================================================================================
-
-Full-Stack developer
---------------------
-
-I am a Full-Stack developer, interested in learning, building and finding ways to make things as simple as possible in every criteria that i've trained and experienced.
-
-* ✉️  You can contact me at [erickims08@gmail.com](mailto:erickims08@gmail.com)
-* 🤝  I'm open to collaborating on I'm open to collaborating on projects
-
-<a href="https://www.github.com/Ericokim" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/Ericokim?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a><a href="https://www.x.com/erico_kims08" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/erico_kims08?logo=twitter&style=for-the-badge&color=0891b2&labelColor=1c1917"
-/></a>
-
-### Skills
-
-
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="NextJs" /></a><a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="Vue" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" width="36" height="36" alt="Sass" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a><a href="https://mui.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/materialui-colored.svg" width="36" height="36" alt="Material UI" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" width="36" height="36" alt="Redux" /></a><a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a><a href="https://babeljs.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/babel-colored.svg" width="36" height="36" alt="Babel" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" width="36" height="36" alt="Vite" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a><a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" width="36" height="36" alt="Heroku" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.digitalocean.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/digitalocean-colored.svg" width="36" height="36" alt="Digital Ocean" /></a>
+<p align="center">
+<img src="profile/cards/01-header.svg" alt="Eric Munene · Full-stack engineer · Nairobi, Kenya." width="100%" />
 </p>
 
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=Ericokim&amp;color=FF8A3D&amp;style=flat-square&amp;label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
-### Socials
+<p align="center">
+<img src="profile/cards/02-about.svg" alt="About Eric in eight messages" width="100%" />
+</p>
 
-<p align="left"> <a href="https://www.dev.to//ericokim" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/devdotto.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/Ericokim" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/eric-kimathi-924021164" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/erico_kims08" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a></p>
+<p align="center">
+<img src="profile/cards/03-tech-stack.svg" alt="Tech Stack: 36 frontend, backend and infrastructure tools" width="100%" />
+</p>
 
-### Badges
+<p align="center">
+<img src="profile/cards/04-github-stats.svg" alt="GitHub Stats" width="49%" />
+<img src="profile/cards/05-languages.svg" alt="Most Used Languages" width="49%" />
+</p>
 
-<b>My GitHub Stats</b>
+<p align="center">
+<img src="profile/cards/06-streak.svg" alt="Contribution Streak" width="100%" />
+</p>
 
-<a href="http://www.github.com/Ericokim"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Ericokim&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<p align="center">
+<img src="profile/cards/07-contribution-tetris.svg" alt="Contribution Tetris: 53-week GitHub activity calendar" width="100%" />
+</p>
 
-<a href="https://github.com/Ericokim" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ericokim&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p align="center">
+<img src="profile/cards/08-contribution-activity.svg" alt="Contribution Activity over the last 60 days" width="100%" />
+</p>
+
+<p align="center">
+<img src="profile/cards/09-trophy-cabinet.svg" alt="Trophy Cabinet: seven threshold-based ranks" width="100%" />
+</p>
+
+<p align="center">
+<a href="https://github.com/Ericokim?tab=achievements"><img src="profile/cards/10-achievements.svg" alt="GitHub Achievements" width="100%" /></a>
+</p>
+
+## Competitive Programming
+
+<p align="center">
+<a href="https://leetcode.com/"><img src="profile/cards/11-leetcode.svg" alt="LeetCode" width="49%" /></a>
+<a href="https://www.codechef.com/"><img src="profile/cards/11-codechef.svg" alt="CodeChef" width="49%" /></a>
+</p>
+
+<p align="center">
+<a href="https://www.geeksforgeeks.org/"><img src="profile/cards/11-geeksforgeeks.svg" alt="GeeksforGeeks" width="49%" /></a>
+<a href="https://www.hackerrank.com/"><img src="profile/cards/11-hackerrank.svg" alt="HackerRank" width="49%" /></a>
+</p>
+
+## Featured Projects
+
+<p align="center">
+<a href="https://github.com/Ericokim/rapidtriage-ems"><img src="profile/cards/12-project-1.svg" alt="rapidtriage-ems: Offline-first triage intake for paramedics, with SQLite sync to an Express API." width="49%" /></a>
+<a href="https://github.com/Ericokim/SurveyFlow"><img src="profile/cards/12-project-2.svg" alt="SurveyFlow: Build and publish surveys, collect responses, and analyse results in a MERN dashboard." width="49%" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Ericokim/weatherai-ops"><img src="profile/cards/12-project-3.svg" alt="weatherai-ops: Search locations, track forecasts, and turn weather data into practical operational advice." width="49%" /></a>
+<a href="https://github.com/Ericokim/educms"><img src="profile/cards/12-project-4.svg" alt="educms: Manage educational content and role-based access with a public publishing portal." width="49%" /></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Ericokim"><img src="profile/cards/13-link-github.svg" alt="GitHub" width="13.4%" /></a><a href="mailto:erickims08@gmail.com"><img src="profile/cards/13-link-gmail.svg" alt="Email" width="13.4%" /></a><a href="https://www.linkedin.com/in/eric-m-kimathi/"><img src="profile/cards/13-link-linkedin.svg" alt="LinkedIn" width="13.4%" /></a><a href="https://leetcode.com/"><img src="profile/cards/13-link-leetcode.svg" alt="LeetCode" width="13.4%" /></a><a href="https://www.codechef.com/"><img src="profile/cards/13-link-codechef.svg" alt="CodeChef" width="13.4%" /></a><a href="https://www.geeksforgeeks.org/"><img src="profile/cards/13-link-geeksforgeeks.svg" alt="GeeksforGeeks" width="13.4%" /></a><a href="https://www.hackerrank.com/"><img src="profile/cards/13-link-hackerrank.svg" alt="HackerRank" width="13.4%" /></a>
+</p>
+
+<p align="center">
+<img src="profile/cards/14-footer.svg" alt="Thanks for stopping by — let&#x27;s build something that scales." width="100%" />
+</p>
